@@ -1,8 +1,8 @@
 class Cj < Formula
   desc "Command-line task runner"
   homepage "https://github.com/jgusta/cjtaskrunner"
-  url "https://github.com/jgusta/cjtaskrunner/archive/refs/tags/v0.3.1.tar.gz"
-  sha256 "2f38a45016df13f54fc580eb01b3dcfd572542e777d5bb1ca418ab0de493f1b2"
+  url "https://github.com/jgusta/cjtaskrunner/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "e91ca1e47cc87cc5be8837856ff6ed381e9a6099b03714399451a8866ee178cf"
   license "MIT"
   head "https://github.com/jgusta/cjtaskrunner.git", branch: "main"
 
